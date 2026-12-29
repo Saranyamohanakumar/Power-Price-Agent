@@ -1,0 +1,53 @@
+[
+  {
+    "tool": "get_day_ahead_prices",
+    "arguments": "{\"zone\":\"DK1\",\"date\":\"2026-12-27\"}",
+    "result": {
+      "zone": "DK1",
+      "date": "2026-12-27",
+      "unit": "EUR/MWh",
+      "hours_of_data": 24,
+      "average": 29.2,
+      "lowest": {
+        "hour_starting": "04:00",
+        "price": -0.1
+      },
+      "highest": {
+        "hour_starting": "17:00",
+        "price": 79.0
+      },
+      "hours_below_zero": 1
+    }
+  },
+  {
+    "tool": "compare_with_recent_days",
+    "arguments": "{\"days\":7,\"zone\":\"DK1\",\"date\":\"2026-12-27\"}",
+    "result": {
+      "zone": "DK1",
+      "date": "2026-12-27",
+      "unit": "EUR/MWh",
+      "average_this_day": 29.2,
+      "days_compared": 7,
+      "average_earlier_days": 138.1,
+      "difference": -108.9,
+      "difference_percent": -79
+    }
+  },
+  {
+    "tool": "get_cheapest_hours",
+    "arguments": "{\"date\":\"2026-12-27\",\"zone\":\"DK1\",\"hours\":4}",
+    "result": {
+      "zone": "DK1",
+      "date": "2026-12-27",
+      "unit": "EUR/MWh",
+      "hours": 4,
+      "first_hour": "03:00",
+      "last_hour": "06:00",
+      "average_price": 0.8
+    }
+  },
+  {
+    "summary": "On 2026-12-27, power prices in zone DK1 averaged 29.2 EUR/MWh, which is 79 percent lower than the previous 7 days. The highest price reached 79.0 EUR/MWh starting at 17:00, while the lowest dropped to -0.1 EUR/MWh starting at 04:00, with 1 hour below zero. The cheapest 4 hours in a row averaged 0.8 EUR/MWh, from 03:00 to 06:00, with the last one starting at 06:00.",
+    "unsupported_numbers": []
+  }
+]

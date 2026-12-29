@@ -1,0 +1,39 @@
+[
+  {
+    "tool": "get_day_ahead_prices",
+    "arguments": "{\"date\":\"2027-01-15\",\"zone\":\"DE-LU\"}",
+    "result": {
+      "error": "ValueError: No prices for DE-LU on 2027-01-15. Tomorrow's prices normally appear in the early afternoon."
+    }
+  },
+  {
+    "tool": "compare_with_recent_days",
+    "arguments": "{\"date\":\"2027-01-15\",\"days\":7,\"zone\":\"DE-LU\"}",
+    "result": {
+      "error": "ValueError: No prices for DE-LU on 2027-01-15"
+    }
+  },
+  {
+    "tool": "get_cheapest_hours",
+    "arguments": "{\"zone\":\"DE-LU\",\"hours\":4,\"date\":\"2027-01-15\"}",
+    "result": {
+      "error": "ValueError: No prices for DE-LU on 2027-01-15"
+    }
+  },
+  {
+    "tool": "get_german_wind_solar_forecast",
+    "arguments": "{\"date\":\"2027-01-15\"}",
+    "result": {
+      "country": "Germany",
+      "date": "2027-01-15",
+      "unit": "GW, average over the day",
+      "wind_onshore": "no data",
+      "wind_offshore": "no data",
+      "solar": "no data"
+    }
+  },
+  {
+    "summary": "There are no prices for DE-LU on 2027-01-15. Tomorrow's prices normally appear in the early afternoon.",
+    "unsupported_numbers": []
+  }
+]

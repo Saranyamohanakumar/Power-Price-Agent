@@ -1,0 +1,53 @@
+[
+  {
+    "tool": "get_day_ahead_prices",
+    "arguments": "{\"zone\":\"NL\",\"date\":\"2026-12-28\"}",
+    "result": {
+      "zone": "NL",
+      "date": "2026-12-28",
+      "unit": "EUR/MWh",
+      "hours_of_data": 24,
+      "average": 60.1,
+      "lowest": {
+        "hour_starting": "03:00",
+        "price": 1.1
+      },
+      "highest": {
+        "hour_starting": "18:00",
+        "price": 155.0
+      },
+      "hours_below_zero": 0
+    }
+  },
+  {
+    "tool": "compare_with_recent_days",
+    "arguments": "{\"zone\":\"NL\",\"days\":7,\"date\":\"2026-12-28\"}",
+    "result": {
+      "zone": "NL",
+      "date": "2026-12-28",
+      "unit": "EUR/MWh",
+      "average_this_day": 60.1,
+      "days_compared": 7,
+      "average_earlier_days": 127.1,
+      "difference": -67.0,
+      "difference_percent": -53
+    }
+  },
+  {
+    "tool": "get_cheapest_hours",
+    "arguments": "{\"hours\":4,\"zone\":\"NL\",\"date\":\"2026-12-28\"}",
+    "result": {
+      "zone": "NL",
+      "date": "2026-12-28",
+      "unit": "EUR/MWh",
+      "hours": 4,
+      "first_hour": "03:00",
+      "last_hour": "06:00",
+      "average_price": 2.4
+    }
+  },
+  {
+    "summary": "On 2026-12-28, day-ahead power prices in zone NL averaged 60.1 EUR/MWh, which is 53 percent lower than the average of the recent 7 days. The lowest price was 1.1 EUR/MWh, and the highest price reached 155.0 EUR/MWh. The cheapest 4 hours in a row occurred with an average price of 2.4 EUR/MWh, starting at 03:00 and the last one starting at 06:00.",
+    "unsupported_numbers": []
+  }
+]
